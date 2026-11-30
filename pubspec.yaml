@@ -1,0 +1,24 @@
+name: tred_mobile_presentation
+description: Product-agnostic presentation framework — BaseViewModel, StateBaseViewModel, widget base classes, and UiState. Zero domain knowledge.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.5.0
+  flutter: ^3.24.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tred_mobile_shell_core:
+    path: ../tred-mobile-shell-core
+  get_it: ^8.0.2
+  provider: ^6.1.5+1
+  freezed_annotation: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^6.0.0
+  build_runner: ^2.4.0
+  freezed: ^2.4.7
