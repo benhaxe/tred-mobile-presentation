@@ -613,11 +613,9 @@ packages:
   tred_mobile_shell_core:
     dependency: "direct main"
     description:
-      path: "."
-      ref: main
-      resolved-ref: "02c35c2577c1d025651c22e75f69d48bf6e6629f"
-      url: "git@github.com:benhaxe/tred-mobile-shell-core.git"
-    source: git
+      path: "../tred-mobile-shell-core"
+      relative: true
+    source: path
     version: "1.0.0"
   typed_data:
     dependency: transitive

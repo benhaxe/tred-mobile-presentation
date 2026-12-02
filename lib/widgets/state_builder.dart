@@ -19,3 +19,5 @@ class StateBuilder<T extends StateBaseViewModel<S>, S> extends StatelessWidget {
     );
   }
 }
+
+typedef StateConsumer<S> = StateBuilder<StateBaseViewModel<S>, S>;
