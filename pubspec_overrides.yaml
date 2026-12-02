@@ -1,0 +1,3 @@
+dependency_overrides:
+  tred_mobile_shell_core:
+    path: ../tred-mobile-shell-core

@@ -11,7 +11,9 @@ dependencies:
   flutter:
     sdk: flutter
   tred_mobile_shell_core:
-    path: ../tred-mobile-shell-core
+    git:
+      url: git@github.com:benhaxe/tred-mobile-shell-core.git
+      ref: main
   get_it: ^8.0.2
   provider: ^6.1.5+1
   freezed_annotation: ^3.0.0
