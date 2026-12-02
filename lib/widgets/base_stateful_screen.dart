@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 import 'package:tred_mobile_shell_core/events/navigation_events.dart';
 import 'package:tred_mobile_presentation/view_models/state_base_view_model.dart';
@@ -50,13 +51,16 @@ class _BaseStatefulScreenState<VM extends StateBaseViewModel<S>, S>
 
   @override
   Widget build(BuildContext context) {
-    return UiStateProvider<VM, S>(
-      viewModel: _viewModel,
-      child: AnimatedBuilder(
-        animation: _viewModel,
-        builder: (context, child) {
-          return widget.buildScreen(context, _viewModel.uiState, _viewModel);
-        },
+    return ListenableProvider<VM>.value(
+      value: _viewModel,
+      child: UiStateProvider<VM, S>(
+        viewModel: _viewModel,
+        child: AnimatedBuilder(
+          animation: _viewModel,
+          builder: (context, child) {
+            return widget.buildScreen(context, _viewModel.uiState, _viewModel);
+          },
+        ),
       ),
     );
   }
