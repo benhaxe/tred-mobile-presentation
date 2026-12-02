@@ -14,11 +14,11 @@ dependencies:
     path: ../tred-mobile-shell-core
   get_it: ^8.0.2
   provider: ^6.1.5+1
-  freezed_annotation: ^2.4.1
+  freezed_annotation: ^3.0.0
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   very_good_analysis: ^6.0.0
   build_runner: ^2.4.0
-  freezed: ^2.4.7
+  freezed: ^3.0.0

@@ -18,3 +18,4 @@ export 'package:tred_mobile_presentation/widgets/view_model_screen.dart';
 export 'package:tred_mobile_presentation/widgets/base_stateful_screen.dart';
 export 'package:tred_mobile_presentation/widgets/base_stateless_screen.dart';
 export 'package:tred_mobile_presentation/widgets/base_stateless_widget.dart';
+export 'package:tred_mobile_presentation/widgets/wrapped_widget.dart';
